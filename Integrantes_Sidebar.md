@@ -1,5 +1,0 @@
-* Luis Carlos Díaz (Inegeniero Electrónico)
-* Germán Giraldo (Inegeniero Electrónico)
-* David Pulido (Inegeniero Electrónico)
-* David Roa (Inegeniero Electrónico)
-* David Gómez (Inegeniero Mecánico)
