@@ -1,0 +1,5 @@
+* Luis Díaz (Ingeniero Electrónico)
+* David Roa (Ingeniero Electrónico)
+* David Pulido (Ingeniero Electrónico)
+* Germán Giraldo (Ingeniero Electrónico)
+* Jorge Gómez (Ingeniero Mecánico)
