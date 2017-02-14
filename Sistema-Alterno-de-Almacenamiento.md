@@ -2,4 +2,4 @@
 
 [SAA002 Gráfica de datos históricos] (Gráfica de datos históricos)
 
-[SAA003 Crear nuevo usuario] (Crear nuevo usuario)
+[SAA003 Registro de usuario] (Registro de un usuario)
