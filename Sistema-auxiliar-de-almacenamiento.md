@@ -1,1 +1,0 @@
-[Sistema auxiliar de almacenamiento]
