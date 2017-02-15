@@ -10,7 +10,6 @@
 |Trigger|Diligenciar los campos de identificación y presionar el botón "Ingresar"|
 |Pre-Condición|El usuario a ingresado a la aplicación de forma correcta y ha tomado las mediciones de las variables a almacenar, es decir, pH en suelo, temperatura en tanque de fermentación y pH en tanque de fermentación.|
 |Post-Condición|Se almacenan los valores ingresados de las variables ambientales medidas, las mediciones se almacenan en la memoria del dispositivo y se envían a la base de datos. |
-|Flujo Normal|1. Los valores ingresados se encuentran en los rangos de medición de la variable y se almacenan en la memoria del dispositivo y se envían a la base de datos.
-2. Se notifica al usuario que los datos que ha ingresado en la aplicación se almacenaron de forma correcta.| 
+|Flujo Normal|1. Los valores ingresados se encuentran en los rangos de medición de la variable y se almacenan en la memoria del dispositivo y se envían a la base de datos. 2. Se notifica al usuario que los datos que ha ingresado en la aplicación se almacenaron de forma correcta.| 
 |Flujo alternativo|1. Los valores ingresados por el usuario, no se encuentran en los rangos establecidos, se genera una alerta que notifica que los valores de los datos ingresados no se encuentran en el rango de medición, para que el mismo usuario modifique los datos erroneos que se intentan almacenar. |
 |Notas y Asunto||
