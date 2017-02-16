@@ -8,4 +8,4 @@
 
 [SR005-Envío de Datos a Coordinador](Envío de datos a Coordinador)
 
-[SR006-Envío de Datos a Coordinador](Envío de datos a Coordinador)
+[SR006-Configuración Front End](Configuración Front End)
