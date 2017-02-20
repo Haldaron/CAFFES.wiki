@@ -1,6 +1,6 @@
 | ID | SAA002 |
 |----|-------|
-|Nombre: |Identificación de Usuarios |
+|Nombre: |Selección de sistema coordinador |
 |Referencias Cruzadas:||
 |Creado por: | David Andrés Roa|
 |Fecha de Creación:| 20/02/2017|
