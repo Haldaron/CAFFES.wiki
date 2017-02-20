@@ -8,4 +8,6 @@
 
 [SR005-Envío de Datos a Coordinador](Envío de datos a Coordinador)
 
-[SR006-Configuración Front End](Configuración Front End)
+[SR006-Configuración de Front End](Configuración de Front End)
+
+[SR007-Vinculación a red Zig-Bee](Vinculación a red Zig-Bee)
