@@ -10,6 +10,6 @@
 |Trigger|Seleccionar el sistema coordinador al que se desea acceder.|
 |Pre-Condición|El usuario se ha identificado de forma exitosa.|
 |Post-Condición|El usuario encuentra una página que le permite seleccionar los sistemas remotos de sensado a los que tiene derecho.|
-|Flujo Normal|El usuario selecciona uno de los sistema remotos de sensado.| 
+|Flujo Normal|El usuario selecciona uno de los sistemas coordinadores y luego aparece una venta con los sistemas remotos de sensado a los que puede acceder.| 
 |Flujo alternativo|El usuario no selecciona ninguno de los sistemas remotos de sensado.|
 |Notas y Asunto||
