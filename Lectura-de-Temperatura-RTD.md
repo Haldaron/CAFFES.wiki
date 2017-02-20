@@ -9,6 +9,7 @@
 |Descripción| El sistema remoto obtiene el valor de voltaje obtenido del sensor de temperatura RTD a través del Analog Front end LMP90100. Se realiza una verificación de factibilidad del valor recibido. El valor leído es almacenado en un registró local, junto con la hora de la medición|
 |Pre-Condición|Existe comunicación con LMP90100, la cual se comprobó como se describe en [SR007-Comprobación de comunicación con LMP90100](Comprobación de comunicación con LMP90100). El RTC del dispositivo está sincronizado con el de la central ([SR009-Sincronización de RTC](Sincronización de RTC))|
 |Post-Condición|Un nuevo registro de medición se ha creado en el log de temperatura|
-|Flujo Normal|1. Ingresa a la URL de la aplicación| 
+|Flujo Normal|1. Ingresa a la URL de la aplicación 
+1. Ingresa a la URL de la aplicación| 
 |Flujo alternativo||
 |Notas y Asunto||
