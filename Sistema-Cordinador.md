@@ -15,11 +15,13 @@
 ##Inicialización-Comunicación XbeeRF
 ##Inicialización-Log de eventos
 [SC004-Crear archivo de log de eventos](Crear archivo de log de eventos)
+[SC004-Crear archivo de eventos posibles](Crear archivo de eventos posibles)
 ##Inicialización-Base de datos local
 [SC004-Crear carpetas por tipo de nodos remotos asociados](Crear carpetas por tipo de nodos remotos asociados)
 [SC004-Crear archivos por variable de medición](Crear archivos por variable de medición)
 ##Rutina
 [SC003-Escuchar de forma constante a los usuarios del sistema](Escuchar de forma constante a los usuarios del sistema)
+[SC003-Mostrar diagnóstico de conexión de los usuarios en interfaz gráfica](Mostrar diagnóstico de conexión de los usuarios en interfaz gráfica)
 ##Ingreso de variables por parte de usuario humano
 [SC003-Recepción tipos de remotos disponibles](Recepción tipos de remotos disponibles)
 [SC003-Actualización en interfaz de tipos de remotos disponibles](Actualización en interfaz de tipos de remotos disponibles)
@@ -41,8 +43,17 @@
 
 ##Ingreso de variables por parte de usuario nodo remoto
 ##Ingreso de variables por parte de usuario Estación meteorológica
-
+[SC003-Solicitud de datos almacenados](Solicitud de datos almacenados)
+[SC003-Escritura de datos recibidos](Escritura de datos recibidos)
 ##Log de eventos
+[SC003-Crear nueva entrada al log](Crear nueva entrada al log)
+[SC003-Eliminar logs ya sincronizados](Eliminar logs ya sincronizados)
+[SC003-Enviar logs no sincronizados](Eliminar logs no sincronizados)
 ##Manejo Base de datos local
+[SC003-Determinar ruta de archivo a escribir](Determinar ruta de archivo a escribir)
+[SC003-Escribir archivo específico](Escribir archivo específico)
+[SC003-Envío de archivos no sincronizados](Envío de archivos no sincronizados)
+[SC003-Eliminar archivos ya sincronizados](Eliminar archivos ya sincronizados)
 ##Diagnosticar conexión
+[SC003-Confirmar conexión USB-Estación metereológica](Confirmar conexión USB-Estación metereológica)
 ##Configuración
