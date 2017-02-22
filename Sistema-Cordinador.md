@@ -19,6 +19,7 @@
 [SC004-Crear carpetas por tipo de nodos remotos asociados](Crear carpetas por tipo de nodos remotos asociados)
 [SC004-Crear archivos por variable de medición](Crear archivos por variable de medición)
 ##Rutina
+[SC003-Escuchar de forma constante a los usuarios del sistema](Escuchar de forma constante a los usuarios del sistema)
 ##Ingreso de variables por parte de usuario humano
 [SC003-Recepción tipos de remotos disponibles](Recepción tipos de remotos disponibles)
 [SC003-Actualización en interfaz de tipos de remotos disponibles](Actualización en interfaz de tipos de remotos disponibles)
@@ -31,9 +32,16 @@
 [SC003-Ingreso de valor de variable](Ingreso de valor de variable)
 [SC003-Selección de unidades de variable](Selección de unidades de variable)
 [SC003-Ingreso de fecha y hora de toma de variable](Ingreso de fecha y hora de toma de variable)
+[SC003-Comprobación local de la variable ingresada](Comprobación local de la variable ingresada)
+[SC003-Comprobación remota de la variable ingresada](Comprobación remota de la variable ingresada)
+[SC003-Recepción de confirmación de ingreso de variable desde el servidor](Recepción de confirmación de ingreso de variable desde el servidor)
+[SC003-Guardar variable de forma local](Guardar variable de forma local)
+[SC003-Mostrar en pantalla la confirmación de variable ingresada](Mostrar en pantalla la confirmación de la variable ingresada)
+
 
 ##Ingreso de variables por parte de usuario nodo remoto
 ##Ingreso de variables por parte de usuario Estación meteorológica
+
 ##Log de eventos
 ##Manejo Base de datos local
 ##Diagnosticar conexión
