@@ -1,17 +1,17 @@
 ##Inicialización-Sistema
 [SC000-Abrir aplicación del sistema](Abrir aplicación del sistema)
 ##Inicialización-Usuario Servidor
-[SC000-Solicitud de conexión con el servidor](Solicitud de conexión con el servidor)
-[SC001-Envio de credenciales de usuario](Envio de credenciales de usuario)
-[SC002-Recepción de autenticación de credenciales de usuario](Recepción de autenticación de credenciales de usuario)
+[SC001-Solicitud de conexión con el servidor](Solicitud de conexión con el servidor)
+[SC002-Envio de credenciales de usuario](Envio de credenciales de usuario)
+[SC003-Recepción de autenticación de credenciales de usuario](Recepción de autenticación de credenciales de usuario)
 ##Inicialización-Usuario Humano
-[SC003-Ingreso de credenciales de usuario](Ingreso de credenciales de usuario)
-[SC003-Mostrar en interfaz el diagnóstico de conexiones del sistema](Mostrar en interfaz el diagnóstico de conexiones del sistema)
-[SC003-Mostrar en interfaz el diagnóstico de inicialización del sistema](Mostrar en interfaz el diagnóstico de inicialización del sistema)
+[SC004-Ingreso de credenciales de usuario](Ingreso de credenciales de usuario)
+[SC005-Mostrar en interfaz el diagnóstico de conexiones del sistema](Mostrar en interfaz el diagnóstico de conexiones del sistema)
+[SC006-Mostrar en interfaz el diagnóstico de inicialización del sistema](Mostrar en interfaz el diagnóstico de inicialización del sistema)
 ##Inicialización-Usuario USB Estación meteorológica
-[SC004-Verificación de conexión USB](Verificación de conexión USB)
+[SC007-Verificación de conexión USB](Verificación de conexión USB)
 ##Inicialización-Comunicación 3G/GPRS
-[SC004-Verificación de conexión a internet](Verificación de conexión a internet)
+[SC008-Verificación de conexión a internet](Verificación de conexión a internet)
 ##Inicialización-Comunicación XbeeRF
 ##Inicialización-Log de eventos
 [SC004-Crear archivo de log de eventos](Crear archivo de log de eventos)
@@ -20,7 +20,18 @@
 [SC004-Crear archivos por variable de medición](Crear archivos por variable de medición)
 ##Rutina
 ##Ingreso de variables por parte de usuario humano
+[SC003-Recepción tipos de remotos disponibles](Recepción tipos de remotos disponibles)
+[SC003-Actualización en interfaz de tipos de remotos disponibles](Actualización en interfaz de tipos de remotos disponibles)
+[SC003-Selección del tipo de nodo remoto](Selección del tipo de nodo remoto)
 [SC003-Envio de selección del tipo de nodo remoto](Envio de selección del tipo de nodo remoto)
+[SC003-Recepción variables disponibles a ingresar](Recepción variables disponibles a ingresar)
+[SC003-Actualización en interfaz de variables disponibles a ingresar](Actualización en interfaz de variables disponibles a ingresar)
+[SC003-Selección de la variable a ingresar](Selección de la variable a ingresar)
+[SC003-Actualización de campos para ingreso de variable](Actualización de campos para ingreso de variable)
+[SC003-Ingreso de valor de variable](Ingreso de valor de variable)
+[SC003-Selección de unidades de variable](Selección de unidades de variable)
+[SC003-Ingreso de fecha y hora de toma de variable](Ingreso de fecha y hora de toma de variable)
+
 ##Ingreso de variables por parte de usuario nodo remoto
 ##Ingreso de variables por parte de usuario Estación meteorológica
 ##Log de eventos
