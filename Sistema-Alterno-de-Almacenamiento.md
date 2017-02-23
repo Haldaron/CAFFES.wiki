@@ -14,4 +14,3 @@
 
 [SAA009 Selección de variable para realizar gráfica de históricos] (Ingreso de dato nuevo de temperatura en tanque en laboratorio)
 
-[SAA009]()
