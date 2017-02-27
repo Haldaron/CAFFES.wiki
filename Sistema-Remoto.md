@@ -1,5 +1,5 @@
 ##Lectura de Sensores
-[SR001-Lectura de Temperatura RTD](Lectura de Temperatura RTD(PT100))
+[SR001-Lectura de Temperatura RTD(PT100)](Lectura de Temperatura RTD)
 
 [SR002-Lectura de Temperatura CMOS](Lectura de Temperatura CMOS)
 
