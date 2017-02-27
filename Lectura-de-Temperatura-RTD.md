@@ -1,6 +1,6 @@
 | ID | SR001 |
 |----|-------|
-|Nombre: | Lectura de Temperatura RTD |
+|Nombre: | Lectura de Temperatura RTD ([PT100](PT100)) |
 |Referencias Cruzadas:||
 |Creado por: | Germán Felipe Giraldo|
 |Fecha de Creación:| 13/02/2017|
