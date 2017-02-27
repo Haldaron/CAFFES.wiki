@@ -1,5 +1,5 @@
 ##Lectura de Sensores
-[SR001-Lectura de Temperatura RTD](Lectura de Temperatura RTD)
+[SR001-Lectura de Temperatura RTD](Lectura de Temperatura RTD(PT100))
 
 [SR002-Lectura de Temperatura CMOS](Lectura de Temperatura CMOS)
 
@@ -16,3 +16,5 @@
 
 ##Configuración
 [SR008-Configuración de Front End](Configuración de Front End)
+
+[SR008-Sincronización de RTC](Sincronización de RTC)
