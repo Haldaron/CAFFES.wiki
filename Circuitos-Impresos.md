@@ -1,7 +1,7 @@
 
 
-![alt text][LEDs]
-![alt text][LEDs]
+![alt text][PCBRemoteBack]
+![alt text][PCBRemoteFront]
 ![alt text][LEDs]
 
 
