@@ -1,4 +1,4 @@
-#Esquematicos
+# Esquemáticos
 
 ![alt text][schConn]
 ![alt text][schLEDs]
