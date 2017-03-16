@@ -1,4 +1,5 @@
 #Esquemáticos
+
 ![alt text][schConn]
 ![alt text][schLEDs]
 ![alt text][schLMP]
@@ -9,6 +10,7 @@
 
 
 #Circuito Impreso
+
 ![alt text][PCBRemoteBack]
 ![alt text][PCBRemoteFront]
 ![alt text][LEDs]
