@@ -8,5 +8,5 @@ Wiki para la documentación del proyecto **Documento técnico de diseño y espec
 ## Planos
 * [Diseño Estructural](Diseño Estructural)
 * [Esquemáticos](Esquemáticos) 
-* [CircuitosImpresos](Circuitos Impresos)
+* [Circuitos Impresos](CircuitosImpresos)
 
