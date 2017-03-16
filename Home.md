@@ -3,10 +3,10 @@ Wiki para la documentación del proyecto **Documento técnico de diseño y espec
 # Documentación
 
 ## Descripción de la Operación
-* [Casos de Uso](Casos de Uso)
+* [Casos de Uso](Casos-de-Uso)
 
 ## Planos
-* [Diseño Estructural](Diseño Estructural)
+* [Diseño Estructural](Diseño-Estructural)
 * [Esquemáticos](Esquemáticos) 
-* [Circuitos Impresos](CircuitosImpresos)
+* [Circuitos Impresos](Circuitos-Impresos)
 
